@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 유학생 학습 도우미</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>AI 유학생 학습 도우미</h1>
+    <p>외국인 유학생을 위한 간단한 강의자료 번역·요약 웹 프로토타입</p>
+  </header>
+
+  <main>
+    <section id="loginPage" class="card">
+      <h2>로그인</h2>
+      <label>학번</label>
+      <input id="studentId" type="text" placeholder="학번을 입력하세요" />
+      <label>비밀번호</label>
+      <input id="password" type="password" placeholder="비밀번호를 입력하세요" />
+      <button onclick="login()">로그인</button>
+      <p id="loginError" class="error"></p>
+    </section>
+
+    <section id="mainPage" class="card hidden">
+      <h2>메인 화면</h2>
+      <p class="welcome">로그인 성공! 강의 자료를 업로드하고 번역/요약 기능을 사용해보세요.</p>
+
+      <div class="uploadBox">
+        <label>강의 자료 업로드</label>
+        <input id="fileInput" type="file" />
+        <button onclick="uploadFile()">파일 업로드</button>
+        <p id="uploadMessage" class="success"></p>
+      </div>
+
+      <div class="buttonGroup">
+        <button onclick="translateText()">번역하기</button>
+        <button onclick="summarizeText()">요약하기</button>
+        <button onclick="showHistory()">학습 기록 보기</button>
+      </div>
+    </section>
+
+    <section id="resultPage" class="card hidden">
+      <h2>결과 화면</h2>
+      <div id="resultBox" class="resultBox"></div>
+      <button onclick="goMain()">메인으로 돌아가기</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026 기말 대체 과제 · AI 유학생 학습 도우미 Prototype</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

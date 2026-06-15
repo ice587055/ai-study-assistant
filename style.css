@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f7fb;
+  color: #222;
+}
+
+header {
+  background: #2f6fb0;
+  color: white;
+  text-align: center;
+  padding: 32px 16px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+main {
+  max-width: 720px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 18px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2f6fb0;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #24598d;
+}
+
+.buttonGroup button {
+  margin-right: 8px;
+}
+
+.hidden {
+  display: none;
+}
+
+.error {
+  color: #d93025;
+  font-weight: bold;
+}
+
+.success {
+  color: #188038;
+  font-weight: bold;
+}
+
+.resultBox {
+  background: #f6f8fa;
+  padding: 18px;
+  border-radius: 12px;
+  line-height: 1.7;
+  white-space: pre-line;
+}
+
+footer {
+  text-align: center;
+  color: #666;
+  margin-bottom: 24px;
+}
